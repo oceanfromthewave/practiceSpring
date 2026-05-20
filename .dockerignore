@@ -1,0 +1,8 @@
+.gradle
+build
+.git
+.github
+.idea
+*.iml
+gradle.properties
+HELP.md
